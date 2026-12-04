@@ -1,3 +1,5 @@
+Requires setup 1B (1D if using the board) (setup v2)
+
 # stm32f4_accelerometer_example
 
 Reads the STM32F4 Discovery board's onboard 3-axis MEMS accelerometer over
@@ -158,18 +160,9 @@ picocom -b 115200 /dev/ttyUSB0
 `--out` as CSV, exiting once the capture completes — useful for
 scripted/automated captures where typing into picocom isn't convenient.
 
-**One-time setup** — create a venv in the project and install `pyserial`
-into it:
+The script needs `pyserial`, which setup part 1D (STM32F4 Discovery board)
+installs. With that environment active, run:
 ```
-python3 -m venv venv
-source venv/bin/activate
-pip install pyserial
-```
-
-**Each run** — activate the venv (if not already active in this shell) and
-run the script:
-```
-source venv/bin/activate
 python3 tools/uart_capture.py --out capture.csv --samples 100
 ```
 
@@ -330,7 +323,7 @@ back afterward, up to the new capacity, still needs no further rebuild.
 ## Python tools (reference)
 
 All scripts are pure standard library (Python 3); `pyserial` is only needed
-for `--port` (real hardware), not `--tcp` (Renode). Run them from the
+for `--port` (real hardware, setup part 1D), not `--tcp` (Renode). Run them from the
 project root.
 
 | Script | What it does | Usage |
