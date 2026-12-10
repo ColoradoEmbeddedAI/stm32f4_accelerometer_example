@@ -1,4 +1,4 @@
-Requires setup 1B (1D if using the board) (setup v2)
+Requires setup [1B](https://github.com/ColoradoEmbeddedAI/setup/blob/main/parts/1B-arm-toolchain-and-renode.md) ([1D](https://github.com/ColoradoEmbeddedAI/setup/blob/main/parts/1D-stm32f4-discovery-board.md) if using the board) ([setup v2](https://github.com/ColoradoEmbeddedAI/setup))
 
 # stm32f4_accelerometer_example
 
@@ -160,7 +160,7 @@ picocom -b 115200 /dev/ttyUSB0
 `--out` as CSV, exiting once the capture completes — useful for
 scripted/automated captures where typing into picocom isn't convenient.
 
-The script needs `pyserial`, which setup part 1D (STM32F4 Discovery board)
+The script needs `pyserial`, which setup part [1D (STM32F4 Discovery board)](https://github.com/ColoradoEmbeddedAI/setup/blob/main/parts/1D-stm32f4-discovery-board.md)
 installs. With that environment active, run:
 ```
 python3 tools/uart_capture.py --out capture.csv --samples 100
